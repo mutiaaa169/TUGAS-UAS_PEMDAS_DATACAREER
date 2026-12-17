@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "nama": "PT. Data Inovasi",
+      "email": "hr@data.com",
+      "password": "123",
+      "industri": "Teknologi",
+      "ukuran": "50-100 orang",
+      "lokasi": "Surabaya",
+      "deskripsi": "Perusahaan konsultan data",
+      "role": "HR"
+    },
+    {
+      "nama": "pelamar",
+      "email": "pelamar123@gmail.com",
+      "password": "pelamar123",
+      "tgl_lahir": "23 Februari 2000",
+      "domisili": "Surabaya",
+      "pendidikan": "S1",
+      "keahlian": "Python, SQL,R",
+      "role": "Pelamar"
+    },
+    {
+      "nama": "hrdata",
+      "email": "hrdata@gmail.com",
+      "password": "hrdata",
+      "industri": "Sains Data",
+      "ukuran": "500",
+      "lokasi": "JL. Pegangsaan Timur 1/19",
+      "deskripsi": "Menganalisis dibidang sains data  ",
+      "role": "HR"
+    },
+    {
+      "nama": "mutia",
+      "email": "mutia@gmail.com",
+      "password": "123456",
+      "tgl_lahir": "16 januari 2008",
+      "domisili": "surabaya",
+      "pendidikan": "S1",
+      "keahlian": "python",
+      "role": "Pelamar"
+    }
+  ],
+  "jobs": [
+    {
+      "posisi": "Junior Data Analyst",
+      "perusahaan": "PT. Data Inovasi",
+      "hr": "hr@data.com",
+      "deskripsi": "Analisis data, visualisasi data, dan pembuatan laporan.",
+      "mode": "On-site",
+      "pengalaman": "Minimal 1 tahun",
+      "domisili": "Surabaya",
+      "skills": "Python, SQL, Machine Learning, Tableau",
+      "umur": "Maksimal 30 tahun",
+      "pendidikan": "S1",
+      "gaji": "Rp 6.000.000 - Rp 8.000.000",
+      "kuota": 2,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Data Analyst",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Mengumpulkan, membersihkan, dan menganalisis data penjualan harian untuk membuat laporan performa bisnis mingguan serta mengidentifikasi tren pasar.",
+      "mode": "Hybrid",
+      "pengalaman": "2",
+      "domisili": "Jakarta Selatan",
+      "skills": "Microsoft Excel, Data Visualization, R",
+      "umur": "21 - 28 tahun",
+      "pendidikan": "S1",
+      "gaji": "6.500.000-8.500.000",
+      "kuota": 2,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Data Scientist",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Membangun dan mengoptimalkan model predictive analytics dan machine learning untuk meningkatkan retensi pelanggan serta efisiensi rantai pasok.",
+      "mode": "Remote (WFH)",
+      "pengalaman": "2-3",
+      "domisili": "-",
+      "skills": "Python, Power BI, Data Visualization, R",
+      "umur": "23-35",
+      "pendidikan": "S1/S2",
+      "gaji": "Rp 13.000.000 - Rp 18.000.000",
+      "kuota": 1,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Business Intelligence (BI) Analyst",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Merancang, mengembangkan, dan memelihara dashboard interaktif untuk kebutuhan manajemen eksekutif serta memastikan akurasi data dari berbagai sumber.",
+      "mode": "On-site",
+      "pengalaman": "Minimal 2 tahun menggunakan BI Tools",
+      "domisili": "Surabaya",
+      "skills": "Microsoft Excel, Power BI, SQL, Data Visualization",
+      "umur": "22 - 32 tahun",
+      "pendidikan": "S1",
+      "gaji": "Rp 9.000.000 - Rp 12.000.000",
+      "kuota": 3,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Data Engineer",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Membangun dan mengelola arsitektur data pipeline (ETL), mengintegrasikan data mentah ke dalam data warehouse, serta menjaga kualitas dan keamanan infrastruktur data.",
+      "mode": "On-site",
+      "pengalaman": "Minimal 2 tahun sebagai Data Engineer",
+      "domisili": "Bandung",
+      "skills": "Statistika, R, Tableau, ETL Pipeline, BigQuery",
+      "umur": "23 - 35 tahun",
+      "pendidikan": "S1",
+      "gaji": "Rp 12.000.000 - Rp 16.500.000",
+      "kuota": 3,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Quantitative Market Research Analyst",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Melakukan riset pasar kuantitatif, mengolah data survei konsumen, serta menyusun rekomendasi strategi pemasaran berbasis data statistik.",
+      "mode": "Hybrid",
+      "pengalaman": "Minimal 1 - 2 tahun di bidang riset pasar",
+      "domisili": "Tangerang Selatan",
+      "skills": "Microsoft Excel, Statistika, Machine Learning, Data Visualization, R, Tableau, Data Cleaning",
+      "umur": "22 - 30 tahun",
+      "pendidikan": "S1",
+      "gaji": "Rp 7.500.000 - Rp 10.000.000",
+      "kuota": 4,
+      "terisi": 0,
+      "aktif": true
+    },
+    {
+      "posisi": "Remote Data Entry & Cleansing Specialist",
+      "perusahaan": "hrdata",
+      "hr": "hrdata@gmail.com",
+      "deskripsi": "Melakukan input data harian ke dalam sistem database, memverifikasi kelengkapan dokumen, serta membersihkan duplikasi dan kesalahan format pada dataset perusahaan.",
+      "mode": "Remote (WFH)",
+      "pengalaman": "Minimal 1 tahun di bidang administrasi atau",
+      "domisili": "-",
+      "skills": "Data Visualization, Data Cleaning",
+      "umur": "20 - 30 tahun",
+      "pendidikan": "S1",
+      "gaji": "Rp 4.000.000 - Rp 5.500.000",
+      "kuota": 4,
+      "terisi": 0,
+      "aktif": true
+    }
+  ],
+  "applications": [
+    {
+      "job": 1,
+      "user": "pelamar123@gmail.com",
+      "cv": "C:/Users/HP/Downloads/CV_FIDHLA NURU' AISYAH.pdf",
+      "portofolio": "-",
+      "status": "terkirim",
+      "hidden": false,
+      "interview": {},
+      "tawaran": {}
+    }
+  ]
+}
